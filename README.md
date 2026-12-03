@@ -7,6 +7,8 @@
 </p>
 
 ## 🖼️Tableau Dashboard
+<img width="1365" height="733" alt="US flights delay and cancellation analysis dashboard" src="https://github.com/user-attachments/assets/fc2cb7f9-0632-437a-b480-7438b74f2ca9" />
+
 
 ### 💻Interactive dashboard
 View the interactive dashboard on [Tableau Public](https://public.tableau.com/app/profile/reshma.haridhas/viz/USFlightDelaysandCancellationsAnalysis/Dashboard1)
