@@ -25,11 +25,18 @@ https://www.kaggle.com/code/reshmaharidhas/us-flight-delays-cancellations-analys
 - Plotly
 
 ## 💻Visualizations
+![](plots/total_flights_by_departure_delay_severity_levels.png)
+![](plots/percent_of_cancelled_flights_in_usa_by_cancellation_reason.png)
+![](plots/top_10_airports_with_cancelled_flights_by_weather.png)
+![](plots/top_10_most_cancelled_flight_routes_by_cities.png)
+![](plots/distribution_of_departure_delay_duration.png)
+![](plots/top_5_cities_of_departure_with_maximum_number_of_flight_delays.png)
+![](plots/median_delayed_departure_of_delayed_flights_by_airlines.png)
 
 ## 🗂️Dataset
 - Source: Kaggle
 - Dataset url: https://www.kaggle.com/datasets/samuelpombourcq/us-flight-delays-and-cancellations-2025-2026
-- Size: 11.73 million rows
+- Size: 11.73 million rows, 40 columns
 
 ## 💻License
 MIT
