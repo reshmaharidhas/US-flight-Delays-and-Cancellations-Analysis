@@ -7,10 +7,10 @@
 </p>
 
 ## 🖼️Tableau Dashboard
-<img width="1365" height="733" alt="US flights delay and cancellation analysis dashboard" src="https://github.com/user-attachments/assets/fc2cb7f9-0632-437a-b480-7438b74f2ca9" />
-
+<img width="1365" height="733" alt="image" src="https://github.com/user-attachments/assets/39892d74-6996-44b3-8768-2a408402d3d1" />
 
 ### 💻Interactive dashboard
+The Tableau dashboard is based on a 10% sample of 11.73 million US domestic flight records. 
 View the interactive dashboard on [Tableau Public](https://public.tableau.com/app/profile/reshma.haridhas/viz/USFlightDelaysandCancellationsAnalysis/Dashboard1)
 
 ### 📌KPI
@@ -18,6 +18,11 @@ View the interactive dashboard on [Tableau Public](https://public.tableau.com/ap
 - Total cancelled flights
 - Cancellation rate
 - Average delay
+
+### 🖱️Interactive filters
+- Airlines
+- Year
+- Departure delay severity
 
 ## 📓Kaggle Notebook
 https://www.kaggle.com/code/reshmaharidhas/us-flight-delays-cancellations-analysis
