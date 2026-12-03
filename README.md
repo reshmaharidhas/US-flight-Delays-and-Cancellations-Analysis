@@ -6,6 +6,17 @@
   <img alt="GitHub License" src="https://img.shields.io/github/license/reshmaharidhas/US-flight-Delays-and-Cancellations-Analysis">
 </p>
 
+## 🖼️Tableau Dashboard
+
+### 💻Interactive dashboard
+View the interactive dashboard on [Tableau Public](https://public.tableau.com/app/profile/reshma.haridhas/viz/USFlightDelaysandCancellationsAnalysis/Dashboard1)
+
+### 📌KPI
+- Total flights
+- Total cancelled flights
+- Cancellation rate
+- Average delay
+
 ## 📓Kaggle Notebook
 https://www.kaggle.com/code/reshmaharidhas/us-flight-delays-cancellations-analysis
 
@@ -15,6 +26,7 @@ https://www.kaggle.com/code/reshmaharidhas/us-flight-delays-cancellations-analys
 - Exporting cleaned dataset
 - Data visualization
 - Key insights
+- Dashboard
 
 ## 💻Tech Stack
 - Python
@@ -23,6 +35,7 @@ https://www.kaggle.com/code/reshmaharidhas/us-flight-delays-cancellations-analys
 - Matplotlib
 - Seaborn
 - Plotly
+- Tableau
 
 ## 💻Visualizations
 ![](plots/total_flights_by_departure_delay_severity_levels.png)
