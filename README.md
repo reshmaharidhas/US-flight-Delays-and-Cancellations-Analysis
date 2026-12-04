@@ -6,6 +6,22 @@
   <img alt="GitHub License" src="https://img.shields.io/github/license/reshmaharidhas/US-flight-Delays-and-Cancellations-Analysis">
 </p>
 
+## 💻Project Overview
+An end-to-end aviation operations analytics project analysing 11.73 million US domestic flight records across 14 reporting airlines and 361 airports between January 2025 and August 2026. The project explores flight delays, cancellations, airline performance, route-level disruptions and seasonal patterns to generate data-driven insights that support operational efficiency and flight reliability.
+
+## 🗂️Dataset
+- Source: US Bureau of Transportation Statistics
+- Dataset url: https://www.kaggle.com/datasets/samuelpombourcq/us-flight-delays-and-cancellations-2025-2026
+- Size: 11.73 million rows, 40 columns
+
+## 💻Business Objectives
+- Identify the reasons for flight delays and cancellations among the domestic flights scheduled between January 2025 and August 2026 in USA.
+- Identify the departure cities, airports, and airlines with highest number of cancellations.
+- Analyze the delay duration for flights departing with taxi time and flight time slot.
+- Explore the top air routes between airports, cities, and states with maximum number of cancellations.
+- Identify the airlines cancelled by weather and carrier reasons.
+- Identify the top busiest departure airports by total flights per day.
+
 ## 🖼️Tableau Dashboard
 <img width="1365" height="733" alt="image" src="https://github.com/user-attachments/assets/39892d74-6996-44b3-8768-2a408402d3d1" />
 
@@ -28,12 +44,15 @@ View the interactive dashboard on [Tableau Public](https://public.tableau.com/ap
 https://www.kaggle.com/code/reshmaharidhas/us-flight-delays-cancellations-analysis
 
 ## 💻Analysis Workflow
-- Exploratory Data Analysis
-- Data cleaning
-- Exporting cleaned dataset
+- Initial Data Exploration
+- Data Cleaning
+- Memory optimization
+- Feature Engineering
+- Data validation
+- Exporting cleaned datasets
 - Data visualization
 - Key insights
-- Dashboard
+- Tableau Dashboard development
 
 ## 💻Tech Stack
 - Python
@@ -52,11 +71,6 @@ https://www.kaggle.com/code/reshmaharidhas/us-flight-delays-cancellations-analys
 ![](plots/distribution_of_departure_delay_duration.png)
 ![](plots/top_5_cities_of_departure_with_maximum_number_of_flight_delays.png)
 ![](plots/median_delayed_departure_of_delayed_flights_by_airlines.png)
-
-## 🗂️Dataset
-- Source: Kaggle
-- Dataset url: https://www.kaggle.com/datasets/samuelpombourcq/us-flight-delays-and-cancellations-2025-2026
-- Size: 11.73 million rows, 40 columns
 
 ## 💻License
 MIT
