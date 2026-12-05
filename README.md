@@ -55,6 +55,7 @@ https://www.kaggle.com/code/reshmaharidhas/us-flight-delays-cancellations-analys
 - Tableau Dashboard development
 
 ## 💻Tech Stack
+- SQL
 - Python
 - Pandas
 - Numpy
