@@ -3,6 +3,9 @@
 <p align="center">
   <a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Freshmaharidhas%2FUS-flight-Delays-and-Cancellations-Analysis"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Freshmaharidhas%2FUS-flight-Delays-and-Cancellations-Analysis&label=Visitors&labelColor=%23000000&countColor=%2300ff00&style=plastic&labelStyle=none" /></a>
   <img alt="GitHub top language" src="https://img.shields.io/github/languages/top/reshmaharidhas/US-flight-Delays-and-Cancellations-Analysis?labelColor=%23000000">
+  <img alt="GitHub language count" src="https://img.shields.io/github/languages/count/reshmaharidhas/US-flight-Delays-and-Cancellations-Analysis?labelColor=%23000000">
+  <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/reshmaharidhas/US-flight-Delays-and-Cancellations-Analysis?labelColor=%23000000">
+  <img alt="GitHub Created At" src="https://img.shields.io/github/created-at/reshmaharidhas/US-flight-Delays-and-Cancellations-Analysis?labelColor=%23000000">
   <img alt="GitHub License" src="https://img.shields.io/github/license/reshmaharidhas/US-flight-Delays-and-Cancellations-Analysis">
 </p>
 
@@ -22,12 +25,12 @@ An end-to-end aviation operations analytics project analysing 11.73 million US d
 - Identify the airlines cancelled by weather and carrier reasons.
 - Identify the top busiest departure airports by total flights per day.
 
+## 💻Interactive dashboard
+View the interactive dashboard on [Tableau Public](https://public.tableau.com/app/profile/reshma.haridhas/viz/USFlightDelaysandCancellationsAnalysis/Dashboard1)
+<p>The Tableau dashboard is based on a 10% sample of 11.73 million US domestic flight records. </p>
+
 ## 🖼️Tableau Dashboard
 <img width="1365" height="733" alt="image" src="https://github.com/user-attachments/assets/39892d74-6996-44b3-8768-2a408402d3d1" />
-
-### 💻Interactive dashboard
-The Tableau dashboard is based on a 10% sample of 11.73 million US domestic flight records. 
-View the interactive dashboard on [Tableau Public](https://public.tableau.com/app/profile/reshma.haridhas/viz/USFlightDelaysandCancellationsAnalysis/Dashboard1)
 
 ### 📌KPI
 - Total flights
